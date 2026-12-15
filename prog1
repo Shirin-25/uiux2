@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+    <style>
+        .container {
+            display: grid;
+            /* grid-template-columns:1fr 2fr 3fr 1fr; */
+            /* grid-template-columns: repeat(2, 3fr); */
+            grid-template-rows:1fr 2fr 3fr 1fr;
+
+        }
+
+        .box {
+            background-color: rgb(9, 142, 80)
+        }
+    </style>
+
+</head>
+
+<body>
+    <H1> Welcome to html</H1>
+
+    <div class="container">
+        <div class="box">home</div>
+        <div class="box">about</div>
+        <div class="box">contact</div>
+        <div class="box">projects</div>
+    </div>
+
+</body>
+
+</html>
